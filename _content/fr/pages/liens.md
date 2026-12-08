@@ -16,7 +16,8 @@ vars: {}
 
 ### Bonnes résolutions 2027
 
-- 𝗖𝗢𝗠𝗠𝗨𝗡𝗜𝗖𝗔𝗧𝗜𝗢𝗡
+#### Communication
+
 - {% link url="https://ethical.net/", type="external", newTab=true %}ethical.net{% endlink %}
 - {% link url="https://framasoft.org/", type="external", newTab=true %}framasoft.org{% endlink %}
 
