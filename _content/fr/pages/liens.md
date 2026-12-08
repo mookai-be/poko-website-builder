@@ -9,12 +9,22 @@ status: noindex
 vars: {}
 ---
 
+# Liens
+
+- {% link url="index", type="internal", collection="pages" %}Site web de mookaï{% endlink %}
+- {% link url="https://www.tess-h.be/", type="external", newTab=true %}Site web de Tess{% endlink %}
+- {% link url="https://www.m4rr.co/fr/", type="external", newTab=true %}Site web de Marc{% endlink %}
+- {% link url="https://www.poko.eco/", type="external" %}Projet poko{% endlink %}
+- {% link url="https://www.wanna-play.be/fr/", type="external" %}Projet Wanna Play{% endlink %}
+- {% link url="stage", type="internal", collection="pages" %}Un stage chez mookaï{% endlink %}
+
+## Réseaux sociaux
+
 - {% link url="https://www.youtube.com/@mooka%C3%AF_be", type="external", newTab=true %}La chaîne YouTube de mookaï{% endlink %}
-- {% link url="index", type="internal", collection="pages" %}Le site web de mookaï{% endlink %}
 - {% link url="https://www.instagram.com/mookai.be/", type="external", newTab=true %}Instagram{% endlink %}
 - {% link url="https://www.facebook.com/profile.php?id=61560323541142", type="external", newTab=true %}Facebook{% endlink %}
 
-### Bonnes résolutions 2027
+## Bonnes résolutions 2027
 
 #### Communication
 
