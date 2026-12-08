@@ -1,6 +1,6 @@
 ---
 translationKey: d-ici-et-d-ailleurs
-order: 8
+order: 9
 lang: fr
 createdAt: 2026-10-08T09:49:00.000Z
 ldType: CreativeWork
@@ -32,7 +32,9 @@ gallery:
 metadata:
   image:
     src: /_images/portfolio/d-ici-et-d-ailleurs/dscf9396-2.webp
+vars: {}
 ---
+
 
 ## Le projet
 

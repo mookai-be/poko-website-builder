@@ -1,6 +1,6 @@
 ---
 translationKey: syneco
-order: 39
+order: 40
 lang: fr
 createdAt: 2026-08-27T09:34:00.000Z
 ldType: WebPage
@@ -12,8 +12,10 @@ tags:
   - branding
   - logo
   - print
+vars: {}
 images: []
 ---
+
 
 
 

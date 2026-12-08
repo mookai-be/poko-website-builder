@@ -1,6 +1,6 @@
 ---
 translationKey: reportage-photo-30-ans-du-germe-ulb
-order: 93
+order: 8
 lang: fr
 createdAt: 2026-12-08T11:54:00.000Z
 ldType: CreativeWork

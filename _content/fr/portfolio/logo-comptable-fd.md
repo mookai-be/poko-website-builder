@@ -1,6 +1,6 @@
 ---
 translationKey: logo-comptable-fd
-order: 81
+order: 82
 lang: fr
 createdAt: 2026-08-27T10:28:00.000Z
 ldType: WebPage
@@ -11,8 +11,10 @@ metadata:
 tags:
   - branding
   - logo
+vars: {}
 images: []
 ---
+
 
 
 

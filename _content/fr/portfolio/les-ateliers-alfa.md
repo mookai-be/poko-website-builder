@@ -1,6 +1,6 @@
 ---
 translationKey: les-ateliers-alfa
-order: 26
+order: 27
 lang: fr
 createdAt: 2026-08-27T10:27:00.000Z
 ldType: WebPage
@@ -11,8 +11,10 @@ metadata:
 tags:
   - branding
   - logo
+vars: {}
 images: []
 ---
+
 
 
 
