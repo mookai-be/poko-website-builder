@@ -21,8 +21,9 @@ vars: {}
 ## Réseaux sociaux
 
 - {% link url="https://www.youtube.com/@mooka%C3%AF_be", type="external", newTab=true %}La chaîne YouTube de mookaï{% endlink %}
-- {% link url="https://www.instagram.com/mookai.be/", type="external", newTab=true %}Instagram{% endlink %}
-- {% link url="https://www.facebook.com/profile.php?id=61560323541142", type="external", newTab=true %}Facebook{% endlink %}
+- {% link url="https://www.instagram.com/mookai.be/", type="external", newTab=true %}Le compte Instagram{% endlink %}
+- {% link url="https://www.facebook.com/profile.php?id=61560323541142", type="external", newTab=true %}La page Facebook{% endlink %}
+- {% link url="https://www.linkedin.com/company/mooka%C3%AF", type="external", newTab=true %}La page LinkedIn{% endlink %}
 
 ## Bonnes résolutions 2027
 
