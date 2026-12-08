@@ -5,7 +5,11 @@ lang: fr
 createdAt: 2026-12-08T11:54:00.000Z
 ldType: CreativeWork
 name: Reportage photo - 30 ans du GERME (ULB)
-vars: {}
+gallery:
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111107367.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111119142.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111119340.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111119383.webp
 ---
 
 ## Le projet
