@@ -78,6 +78,9 @@ gallery:
   - /_images/portfolio/cyberpaw/dscf2653-2.webp
   - /_images/portfolio/cyberpaw/dscf2654-2.webp
   - /_images/portfolio/cyberpaw/dscf2658-2.webp
+metadata:
+  image:
+    src: /_images/portfolio/cyberpaw/cyberpaw-logo-carre-rvb-34.webp
 preview:
   image:
     src: /_images/portfolio/cyberpaw/cyberpaw-logo-carre-rvb-34.webp
