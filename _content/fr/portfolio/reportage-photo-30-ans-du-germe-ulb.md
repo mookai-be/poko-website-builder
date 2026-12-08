@@ -15,7 +15,6 @@ gallery:
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111120146.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111120286.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111120297.webp
-vars: {}
 ---
 
 ## Le projet
