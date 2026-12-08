@@ -17,20 +17,20 @@ vars: {}
 ### Bonnes résolutions 2027
 
 - 𝗖𝗢𝗠𝗠𝗨𝗡𝗜𝗖𝗔𝗧𝗜𝗢𝗡
-- https://ethical.net/
-- https://framasoft.org/
+- {% link url="https://ethical.net/", type="external", newTab=true %}ethical.net{% endlink %}
+- {% link url="https://framasoft.org/", type="external", newTab=true %}framasoft.org{% endlink %}
 
 #### Graphisme
 
-- https://auricartisan.com/
-- https://www.fontshare.com/
+- {% link url="https://auricartisan.com/", type="external", newTab=true %}auricartisan.com{% endlink %}
+- {% link anchor="https://www.fontshare.com/", type="internal", collection="pages", newTab=true %}fontshare.com{% endlink %}
 
 #### Web
 
-- https://pagespeed.web.dev/
-- https://www.websitecarbon.com/
-- https://squoosh.app/
+- {% link url="https://pagespeed.web.dev/", type="external", newTab=true %}pagespeed.web.dev{% endlink %}
+- {% link url="https://www.websitecarbon.com/", type="external", newTab=true %}websitecarbon.com{% endlink %}
+- {% link url="https://squoosh.app/", type="external", newTab=true %}squoosh.app{% endlink %}
 
 #### Digital
 
-- https://bitwarden.com/
+- {% link url="https://bitwarden.com/", type="external", newTab=true %}bitwarden.com{% endlink %}
