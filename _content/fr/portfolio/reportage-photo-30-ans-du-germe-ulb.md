@@ -20,7 +20,11 @@ gallery:
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111120399.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111120580.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf2381.webp
-vars: {}
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf0778.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1144.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1160.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1201.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1598.webp
 ---
 
 ## Le projet
