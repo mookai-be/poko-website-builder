@@ -4,7 +4,7 @@ order: 8
 lang: fr
 createdAt: 2026-12-08T11:54:00.000Z
 ldType: CreativeWork
-name: Reportage photo - 30 ans du GERME (ULB)
+name: Reportage photo
 gallery:
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111107367.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/1793111119142.webp
