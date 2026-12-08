@@ -14,7 +14,7 @@ vars: {}
 - {% link url="https://www.instagram.com/mookai.be/", type="external", newTab=true %}Instagram{% endlink %}
 - {% link url="https://www.facebook.com/profile.php?id=61560323541142", type="external", newTab=true %}Facebook{% endlink %}
 
-### Bonnes résolutions
+### Bonnes résolutions 2027
 
 - 𝗖𝗢𝗠𝗠𝗨𝗡𝗜𝗖𝗔𝗧𝗜𝗢𝗡
 - https://ethical.net/
