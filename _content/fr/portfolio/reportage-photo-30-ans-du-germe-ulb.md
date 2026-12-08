@@ -22,6 +22,7 @@ gallery:
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf2381.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf0778.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1144.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1201.webp
 ---
 
 ## Le projet
