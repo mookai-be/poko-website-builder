@@ -24,6 +24,7 @@ gallery:
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1144.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1201.webp
   - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1160.webp
+  - /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf1598.webp
 metadata:
   image:
     src: /_images/portfolio/reportage-photo-30-ans-du-germe-ulb/dscf0778.webp
