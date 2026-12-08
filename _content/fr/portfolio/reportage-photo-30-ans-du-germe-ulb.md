@@ -31,7 +31,7 @@ metadata:
 
 ## Le projet
 
-Reportage photo lors d'une journée d'étude organisée par le GERME (ULB), consacrée aux inégalités et aux rapports de minorisation à l'ère du conservatisme réactionnaire, et leur 30 ans.
+Reportage photo lors d'une journée d'étude organisée par {% link url="https://germe.phisoc.ulb.be/actualites/15-oct-2026-journee-detude-les-inegalites-et-les-rapports-de-minorisation-a-lere-du-conservatisme-reactionnaire", type="external", newTab=true %}le GERME (ULB){% endlink %}, consacrée aux inégalités et aux rapports de minorisation à l'ère du conservatisme réactionnaire, et leur 30 ans.
 
 Présence tout au long de l'événement, Tess a documenté les différents temps de la journée: conférences, pauses, interventions, échanges et moments de rencontre entre les participant·es.
 
