@@ -10,6 +10,7 @@ eleventyNavigation:
   title: À propos
 metadata:
   legalName: mookaï asbl
+vars: {}
 ---
 
 # À propos
@@ -130,13 +131,14 @@ Notre logo est un **sigil**, un symbole créé à partir des lettres d’un mot 
 
 ## On cherche des complices
 
-On travaille avec des indépendants, des asbl, des coopératives, des petites structures qui ont quelque chose à dire et besoin d'aide pour le dire bien.
+On est ouverts aux collaborations ponctuelles avec des personnes qui apportent des compétences complémentaires aux nôtres, ainsi qu'aux rencontres autour de poko, notre CMS open source.
 
-On est aussi ouverts aux **partenariats** avec d'autres agences, freelances créatifs ou développeurs qui partagent nos valeurs, que ce soit pour collaborer, compléter nos compétences ou se passer des projets.
+Avant de nous contacter, prends le temps de découvrir mookaï, nos services, nos valeurs et nos projets. Si ta proposition concerne une solution, un service ou un outil que nous développons ou proposons déjà, inutile de nous solliciter. Les messages génériques, démarchages commerciaux et propositions automatisées ne nous intéressent pas et resteront sans réponse.
 
-Tu veux rejoindre l'aventure en tant que stagiaire (dev, graphisme, communication)?
+Tu as une proposition concrète et pertinente? On sera ravis de te lire!
+Tu souhaites rejoindre l'aventure en tant que stagiaire (développement, graphisme, communication)?
 
-[Dis-le nous](/contact/){.cta} [Infos stages](/stage/){.cta}
+[Nous contacter](/contact/){.cta} [Infos stages](/stage/){.cta}
 :::
 
 ::: div {.full-bleed .banner}
