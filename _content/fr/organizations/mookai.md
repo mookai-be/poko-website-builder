@@ -131,7 +131,7 @@ Notre logo est un **sigil**, un symbole créé à partir des lettres d’un mot 
 
 ## On cherche des complices
 
-On est ouverts aux collaborations ponctuelles avec des personnes qui apportent des compétences complémentaires aux nôtres, ainsi qu'aux rencontres autour de poko, notre CMS open source.
+On est ouverts aux collaborations ponctuelles avec des personnes qui apportent **des compétences complémentaires** aux nôtres, ainsi qu'aux rencontres autour de {% link url="https://www.poko.eco/", type="external", newTab=true %}poko{% endlink %}, notre CMS open source.
 
 Avant de nous contacter, prends le temps de découvrir mookaï, nos services, nos valeurs et nos projets. Si ta proposition concerne une solution, un service ou un outil que nous développons ou proposons déjà, inutile de nous solliciter. Les messages génériques, démarchages commerciaux et propositions automatisées ne nous intéressent pas et resteront sans réponse.
 
